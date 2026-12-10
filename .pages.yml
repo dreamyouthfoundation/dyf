@@ -1,0 +1,21 @@
+content:
+  - name: home
+    label: Home
+    type: file
+    path: index.html
+  - name: about
+    label: About
+    type: file
+    path: about.html
+  - name: activities
+    label: Activities
+    type: file
+    path: activities.html
+  - name: committee
+    label: Committee
+    type: file
+    path: committee.html
+  - name: contact
+    label: Contact
+    type: file
+    path: contact.html
